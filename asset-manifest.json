@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "./static/css/main.2ae32ddf.css",
+    "main.js": "./static/js/main.e2c2d5e9.js",
+    "workbox-fd2bad41.js.map": "./workbox-fd2bad41.js.map",
+    "static/media/Geist-Bold.woff2": "./static/media/Geist-Bold.2d867dfd3467e03d638f.woff2",
+    "static/media/Geist-Medium.woff2": "./static/media/Geist-Medium.4d9cac5f65d9e08a0a4f.woff2",
+    "static/media/Geist-Regular.woff2": "./static/media/Geist-Regular.bddca65ad845ef52ee29.woff2",
+    "workbox-fd2bad41.js": "./workbox-fd2bad41.js",
+    "static/media/unitflow_logo_m_l.png": "./static/media/unitflow_logo_m_l.3898d3d5d2ffa1952725.png",
+    "static/media/unitflow_logo_m_d.png": "./static/media/unitflow_logo_m_d.9fb9a42060f94c63d10e.png",
+    "service-worker.js.map": "./service-worker.js.map",
+    "service-worker.js": "./service-worker.js",
+    "index.html": "./index.html",
+    "main.2ae32ddf.css.map": "./static/css/main.2ae32ddf.css.map",
+    "main.e2c2d5e9.js.map": "./static/js/main.e2c2d5e9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2ae32ddf.css",
+    "static/js/main.e2c2d5e9.js"
+  ]
+}
